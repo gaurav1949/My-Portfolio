@@ -1,4 +1,4 @@
-# Charan Munur — Portfolio
+# Gaurav Dalvi — Portfolio
 
 A minimal, editorial developer portfolio built with React 19, Vite, TypeScript, and Tailwind CSS v4. Features responsive case-study detail pages, open-source contribution tracking, technical writing archive, interactive GitHub activity graph, and privacy-preserving visitor counter.
 

@@ -17,7 +17,7 @@ const ProjectCard = ({ name, imgSrc, description, techStack, liveLink, githubLin
       className="group flex flex-col gap-2 bg-card border border-dashed border-border/80 p-1.5 rounded-xl w-full overflow-hidden hover:bg-muted/20 transition-all duration-200 cursor-pointer"
     >
       <div className="group/image rounded-lg overflow-hidden border border-border/80 bg-muted/30">
-        <img
+         <img
           src={imgSrc}
           alt={name}
           loading="lazy"

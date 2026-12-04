@@ -7,16 +7,16 @@ export interface TechItem {
 export const skills: TechItem[] = [
   { name: "React", icon: "/tech/react.svg" },
   { name: "JavaScript", icon: "/tech/js.svg" },
-  { name: "TypeScript", icon: "/tech/typescript.svg" },
   { name: "Tailwind CSS", icon: "/tech/tailwindcss.svg" },
-  { name: "Spring Boot", icon: "/tech/springboot.svg" },
+  { name: "Node.js", icon: "/tech/nodejs-light.svg", darkIcon: "/tech/nodejs-dark.svg" },
   { name: "Supabase", icon: "/tech/supabase.svg" },
-  { name: "Redis", icon: "/tech/redis.svg" },
+  { name: "ShadcnUI", icon: "/tech/shadcn-ui-light.svg", darkIcon: "/tech/shadcn-ui-dark.svg" },
+  { name: "PostgreSQL", icon: "/tech/postgre.svg" },
 ];
 
 export const frontendSkills: TechItem[] = [
   { name: "React", icon: "/tech/react.svg" },
-  { name: "TypeScript", icon: "/tech/typescript.svg" },
+  
   { name: "JavaScript", icon: "/tech/js.svg" },
   { name: "Tailwind CSS", icon: "/tech/tailwindcss.svg" },
   {
@@ -34,12 +34,12 @@ export const frontendSkills: TechItem[] = [
 ];
 
 export const backendSkills: TechItem[] = [
-  { name: "Java", icon: "/tech/java.svg" },
-  { name: "Spring Boot", icon: "/tech/springboot.svg" },
+  { name: "Node.js", icon: "/tech/nodejs-light.svg", darkIcon: "/tech/nodejs-dark.svg" },
+  
   { name: "MySQL", icon: "/tech/mysql.svg" },
   { name: "Supabase", icon: "/tech/supabase.svg" },
   { name: "PostgreSQL", icon: "/tech/postgre.svg" },
-  { name: "Redis", icon: "/tech/redis.svg" },
+  
 ];
 
 export const toolsSkills: TechItem[] = [

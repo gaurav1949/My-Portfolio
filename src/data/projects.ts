@@ -63,7 +63,7 @@ export const projects: Project[] = [
       projectTech.postgresql,
       projectTech.jwt,
     ],
-    liveLink: "",
+    liveLink: "https://civic-connects.netlify.app/",
     githubLink: "https://github.com/gaurav1949/civic-connect",
   },
   
@@ -132,7 +132,7 @@ export const projects: Project[] = [
       projectTech.nodejs,
       projectTech.postgresql,
     ],
-    liveLink: "",
+    liveLink: "https://airecipeplatform.netlify.app/",
     githubLink: "https://github.com/gaurav1949/Password-manager",
   }
 

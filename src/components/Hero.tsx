@@ -119,7 +119,7 @@ const Hero = () => {
               </Button>
             </a>
             <a
-              href="https://drive.google.com/file/d/1E6TROYf_Srckd-GuEcJIt-TKC-RwWoKs/view?usp=sharing"
+              href="https://drive.google.com/file/d/19ZGyYJ_XJOYYN8sQ4zxKqT8-VFbgZSHH/view?usp=sharing"
               target="_blank"
               rel="noreferrer"
             >

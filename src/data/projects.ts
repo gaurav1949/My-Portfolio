@@ -37,7 +37,7 @@ export const projects: Project[] = [
       projectTech.webcodecs,
       projectTech.framermotion,
     ],
-    liveLink: "",
+    liveLink: "https://airecipeplatform.netlify.app/",
     githubLink: "https://github.com/gaurav1949/ai-recipe-platform",
   },
 
@@ -132,7 +132,7 @@ export const projects: Project[] = [
       projectTech.nodejs,
       projectTech.postgresql,
     ],
-    liveLink: "https://airecipeplatform.netlify.app/",
+    liveLink: "",
     githubLink: "https://github.com/gaurav1949/Password-manager",
   }
 
